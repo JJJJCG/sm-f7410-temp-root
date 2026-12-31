@@ -1,0 +1,8 @@
+start uid=0 ctx=u:r:kernel:s0 enforce=Permissive
+before: module=0
+bind mounted kdp
+ksud 3.2.5-JamXi
+late_rc=0
+outer_rc=0
+after: module=
+/data/local/tmp/w/umh_action.sh[26]: ls: can't execute: Permission denied
